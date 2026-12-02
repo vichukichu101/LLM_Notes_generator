@@ -1,0 +1,15 @@
+LICENSE
+README.md
+pyproject.toml
+src/llm_notes/__init__.py
+src/llm_notes/audio.py
+src/llm_notes/cli.py
+src/llm_notes/config.py
+src/llm_notes/formatter.py
+src/llm_notes/generator.py
+src/llm_notes/transcriber.py
+src/llm_notes_generator.egg-info/PKG-INFO
+src/llm_notes_generator.egg-info/SOURCES.txt
+src/llm_notes_generator.egg-info/dependency_links.txt
+src/llm_notes_generator.egg-info/entry_points.txt
+src/llm_notes_generator.egg-info/top_level.txt

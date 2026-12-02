@@ -1,0 +1,2 @@
+[console_scripts]
+llm-notes = llm_notes.cli:main
